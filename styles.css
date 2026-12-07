@@ -204,6 +204,13 @@ section.tight { padding: 2.25rem 0; }
     border: 1px solid var(--line); border-radius: 6px; padding: 1.4rem;
     display: grid; grid-template-columns: 1fr; gap: .4rem;
 }
+.person--photo { grid-template-columns: 96px minmax(0, 1fr); column-gap: 1.15rem; align-items: start; }
+.person__photo {
+    width: 96px; height: 96px; border-radius: 50%;
+    object-fit: cover; object-position: 50% 22%;
+    background: var(--bg-soft-2); display: block;
+}
+.person__text { display: grid; gap: .4rem; }
 .person__name { font-family: var(--font-heading); font-size: 1.05rem; font-weight: 600; }
 .person__role { font-size: .88rem; color: var(--accent-dark); }
 .person__body { font-size: .94rem; color: var(--ink-soft); }
@@ -296,6 +303,8 @@ dl.contact dd { margin: 0; }
 }
 @media (max-width: 620px) {
     .topics li, .news li, .row, dl.contact { grid-template-columns: 1fr; gap: .4rem; }
+    .person--photo { grid-template-columns: 72px minmax(0, 1fr); column-gap: .9rem; }
+    .person__photo { width: 72px; height: 72px; }
     .news li { gap: .25rem; }
     section { padding: 2.5rem 0; }
 }
